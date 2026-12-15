@@ -51,7 +51,7 @@ RUN chmod 755 /tmp/local/usr/bin/entrypoint \
 FROM docker.io/library/alpine:3.25 AS gitea
 
 LABEL description="Кастомная сборка Gitea с генерацией идентиконов на прозрачном фоне, изменённой цветовой палитрой и полным переводом на русский язык. Модифицирована домашняя страница и ссылки на документацию." 
-LABEL version="1.27.4"
+LABEL version="1.27.5"
 
 EXPOSE 22 3000
 
